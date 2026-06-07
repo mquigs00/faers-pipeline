@@ -1,0 +1,17 @@
+# Local terraform state
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+
+# AWS
+.aws/
+credentials
+
+# Python
+*.pyc
+.env
+venv/
+
+.idea
